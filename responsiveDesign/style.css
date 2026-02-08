@@ -1,0 +1,57 @@
+body {
+    background-color: #f0f2f5;
+    padding: 50px 20px;
+    font-family: sans-serif;
+}
+
+.services-container {
+    display: grid;
+    /* The Magic Line: */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    border-bottom: 4px solid #007bff;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+:root {
+    --bg-color: #f4f0f5;
+    --card-bg: #ffffff;
+    --text-color: #333;
+    --accent-color: #007bff;
+}
+
+/* When the [data-theme="dark"] attribute is added to the <html> tag */
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #f0f2f5;
+    --accent-color: #3399ff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s; /* Smooth transition when colors change */
+}
+
+.service-card {
+    background: var(--card-bg);
+    border-bottom: 4px solid var(--accent-color);
+}
